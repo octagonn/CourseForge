@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+
+# Environment and secrets (never commit API keys)
+.env
+.env.*
+.env.local
+.env.*.local
+*.local
+
+# IDE / editor
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Build output (plugin builds to root main.js)
+# Uncomment if you use a build/ dir: build/
+
+# Local config that may contain secrets
+.claude/settings.local.json

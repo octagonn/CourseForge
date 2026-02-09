@@ -1,0 +1,450 @@
+/* CourseForge plugin styles */
+
+.courseforge-view {
+  padding: 1rem 1.25rem;
+  max-width: 480px;
+}
+
+.courseforge-view-header h2 {
+  margin: 0 0 0.25rem 0;
+  font-size: 1.25rem;
+}
+
+.courseforge-view-desc {
+  color: var(--text-muted);
+  font-size: 0.9rem;
+  margin: 0 0 1rem 0;
+}
+
+.courseforge-view-folder {
+  margin-bottom: 1rem;
+  font-size: 0.85rem;
+}
+
+.courseforge-view-folder code {
+  font-size: 0.8rem;
+  padding: 0.15rem 0.4rem;
+  border-radius: 4px;
+  background: var(--background-secondary);
+}
+
+.courseforge-view-section h3 {
+  font-size: 0.95rem;
+  margin: 0 0 0.5rem 0;
+  color: var(--text-muted);
+}
+
+.courseforge-view-commands {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.courseforge-view-command {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
+.courseforge-view-command button {
+  flex-shrink: 0;
+  padding: 0.35rem 0.75rem;
+  font-size: 0.85rem;
+  cursor: pointer;
+  border-radius: 6px;
+  border: 1px solid var(--background-modifier-border);
+  background: var(--background-primary);
+  color: var(--text-normal);
+}
+
+.courseforge-view-command button:hover {
+  background: var(--background-secondary);
+}
+
+.courseforge-view-command-desc {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+
+.courseforge-view-footer {
+  margin-top: 1.5rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--background-modifier-border);
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+
+.courseforge-view-footer p {
+  margin: 0;
+}
+
+.courseforge-modal-desc {
+  color: var(--text-muted);
+  font-size: 0.9rem;
+  margin: 0 0 1rem 0;
+  line-height: 1.4;
+}
+
+/* Chat view */
+.courseforge-chat-view {
+  display: flex;
+  flex-direction: column;
+  max-width: 520px;
+  height: 100%;
+}
+
+.courseforge-chat-view .courseforge-view-header {
+  flex-shrink: 0;
+}
+
+.courseforge-quick-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 0.75rem;
+  flex-shrink: 0;
+}
+
+.courseforge-quick-actions button {
+  padding: 0.4rem 0.75rem;
+  font-size: 0.85rem;
+  cursor: pointer;
+  border-radius: 6px;
+  border: 1px solid var(--background-modifier-border);
+  background: var(--background-secondary);
+  color: var(--text-normal);
+}
+
+.courseforge-quick-actions button:hover {
+  background: var(--background-modifier-hover);
+}
+
+.courseforge-chat-messages-wrap {
+  flex: 1;
+  min-height: 120px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.courseforge-chat-messages {
+  flex: 1;
+  overflow-y: auto;
+  padding: 0.5rem 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.courseforge-chat-bubble {
+  max-width: 92%;
+  align-self: flex-start;
+}
+
+.courseforge-chat-bubble.courseforge-chat-user {
+  align-self: flex-end;
+}
+
+.courseforge-chat-bubble-inner {
+  padding: 0.6rem 0.85rem;
+  border-radius: 12px;
+  background: var(--background-secondary);
+  border: 1px solid var(--background-modifier-border);
+}
+
+.courseforge-chat-bubble.courseforge-chat-user .courseforge-chat-bubble-inner {
+  background: var(--interactive-accent);
+  color: var(--text-on-accent);
+  border-color: var(--interactive-accent);
+}
+
+.courseforge-chat-text {
+  font-size: 0.9rem;
+  line-height: 1.45;
+  white-space: pre-wrap;
+  word-break: break-word;
+  user-select: text;
+  -webkit-user-select: text;
+  cursor: text;
+}
+
+.courseforge-chat-text * {
+  user-select: text;
+  -webkit-user-select: text;
+}
+
+.courseforge-chat-bubble-inner {
+  user-select: text;
+  -webkit-user-select: text;
+}
+
+.courseforge-chat-text strong {
+  font-weight: 600;
+}
+
+.courseforge-chat-meta {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  margin-top: 0.35rem;
+}
+
+.courseforge-chat-user .courseforge-chat-meta {
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.courseforge-course-picker {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+.courseforge-course-picker button {
+  padding: 0.35rem 0.6rem;
+  font-size: 0.8rem;
+  cursor: pointer;
+  border-radius: 6px;
+  border: 1px solid var(--background-modifier-border);
+  background: var(--background-primary);
+  color: var(--text-normal);
+}
+
+.courseforge-course-picker button:hover {
+  background: var(--background-modifier-hover);
+}
+
+.courseforge-chat-input-wrap {
+  display: flex;
+  gap: 0.5rem;
+  align-items: flex-end;
+  flex-shrink: 0;
+  padding-top: 0.5rem;
+  border-top: 1px solid var(--background-modifier-border);
+}
+
+.courseforge-chat-input-wrap textarea {
+  flex: 1;
+  min-height: 2.5em;
+  resize: none;
+  padding: 0.5rem 0.6rem;
+  font-size: 0.9rem;
+  border-radius: 8px;
+  border: 1px solid var(--background-modifier-border);
+  background: var(--background-primary);
+  color: var(--text-normal);
+}
+
+.courseforge-chat-input-wrap button {
+  padding: 0.5rem 1rem;
+  font-size: 0.9rem;
+  cursor: pointer;
+  border-radius: 8px;
+  border: 1px solid var(--interactive-accent);
+  background: var(--interactive-accent);
+  color: var(--text-on-accent);
+}
+
+.courseforge-chat-input-wrap button:hover {
+  opacity: 0.9;
+}
+
+/* Progress bar */
+.courseforge-progress-wrap {
+  flex-shrink: 0;
+  padding: 0.5rem 0;
+}
+
+.courseforge-progress-bar {
+  display: none;
+}
+
+.courseforge-progress-track {
+  height: 8px;
+  border-radius: 4px;
+  background: var(--background-secondary);
+  overflow: hidden;
+  margin-bottom: 0.35rem;
+}
+
+.courseforge-progress-fill {
+  height: 100%;
+  width: 0%;
+  background: var(--interactive-accent);
+  transition: width 0.2s ease;
+}
+
+.courseforge-progress-label {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+}
+
+/* Stop button */
+.courseforge-stop-btn {
+  display: none;
+  margin-top: 0.5rem;
+  padding: 0.4rem 1rem;
+  font-size: 0.85rem;
+  cursor: pointer;
+  border-radius: 6px;
+  border: 1px solid var(--text-error);
+  background: transparent;
+  color: var(--text-error);
+}
+
+.courseforge-stop-btn:hover {
+  background: var(--text-error);
+  color: white;
+}
+
+/* New chat button */
+.courseforge-new-chat-btn {
+  margin-left: auto;
+  background: transparent !important;
+  border-color: var(--text-muted) !important;
+  color: var(--text-muted) !important;
+}
+
+.courseforge-new-chat-btn:hover {
+  background: var(--background-modifier-hover) !important;
+  color: var(--text-normal) !important;
+}
+
+/* Settings Page */
+.courseforge-settings {
+  max-width: 800px;
+}
+
+.courseforge-settings h3 {
+  margin: 1.5rem 0 0.75rem 0;
+  padding-bottom: 0.5rem;
+  border-bottom: 1px solid var(--background-modifier-border);
+  font-size: 1rem;
+}
+
+.courseforge-settings-header {
+  margin-bottom: 1rem;
+}
+
+.courseforge-settings-header h2 {
+  margin: 0 0 0.25rem 0;
+}
+
+/* Provider Grid */
+.courseforge-provider-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+}
+
+.courseforge-provider-card {
+  padding: 0.75rem;
+  border-radius: 8px;
+  border: 2px solid var(--background-modifier-border);
+  background: var(--background-primary);
+  cursor: pointer;
+  transition: all 0.15s ease;
+  position: relative;
+}
+
+.courseforge-provider-card:hover {
+  border-color: var(--text-muted);
+  background: var(--background-secondary);
+}
+
+.courseforge-provider-card.active {
+  border-color: var(--interactive-accent);
+  background: var(--background-primary-alt);
+}
+
+.courseforge-provider-card.configured .courseforge-provider-check {
+  color: var(--text-success);
+}
+
+.courseforge-provider-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.35rem;
+}
+
+.courseforge-provider-name {
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+.courseforge-provider-check {
+  font-size: 0.85rem;
+  opacity: 0.7;
+}
+
+.courseforge-provider-desc {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  margin: 0;
+  line-height: 1.35;
+}
+
+.courseforge-provider-badge {
+  display: inline-block;
+  margin-top: 0.5rem;
+  padding: 0.15rem 0.5rem;
+  font-size: 0.7rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  background: var(--interactive-accent);
+  color: var(--text-on-accent);
+  border-radius: 4px;
+}
+
+/* Config Section */
+.courseforge-config-section {
+  background: var(--background-secondary);
+  padding: 1rem;
+  border-radius: 8px;
+  margin-bottom: 1rem;
+}
+
+.courseforge-config-section h3 {
+  margin-top: 0;
+  border: none;
+  padding: 0;
+}
+
+.courseforge-key-link {
+  display: inline-block;
+  margin-left: 0.5rem;
+  font-size: 0.85rem;
+}
+
+/* Save Section */
+.courseforge-save-section {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin: 1.5rem 0;
+  padding: 1rem;
+  background: var(--background-secondary);
+  border-radius: 8px;
+}
+
+.courseforge-save-btn {
+  padding: 0.6rem 1.5rem;
+  font-size: 0.95rem;
+  font-weight: 500;
+}
+
+.courseforge-save-status {
+  font-size: 0.9rem;
+  color: var(--text-muted);
+}
+
+.courseforge-save-status.success {
+  color: var(--text-success);
+  font-weight: 500;
+}
+
+/* Other Section */
+.courseforge-other-section {
+  margin-top: 1rem;
+}
