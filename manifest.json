@@ -1,7 +1,7 @@
 {
   "id": "courseforge",
   "name": "CourseForge",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "minAppVersion": "0.15.0",
   "description": "Turn certification docs into a structured course with lessons, activities, quizzes, and progress.",
   "author": "octagonn",
